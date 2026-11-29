@@ -1,0 +1,16 @@
+
+| TIME         | TOPIC  | TYPE   |                                                              | CONTEXT - AFFILIATION                             | CONTEXT - LOCATION                                                  |
+|--------------|--------|--------|--------------------------------------------------------------|---------------------------------------------------|---------------------------------------------------------------------|
+|              | music  | band   | AA                                                           | Boy Bands                                         | South Korea                                                         |
+|              | music  | band   | Aa!                                                          | J-Pop                                             | Japan                                                               |
+| 1847 --      | school | group  | Architectural Association School of Architecture             | Architecture                                      | London, Greater London, England, UK                                 |
+| 1929 --      | media  | info   | Academy Award                                                | Accolades & Awards                                | Hollywood, Los Angeles, Los Angeles County, California, USA         |
+| 1966         | media  | trivia | Doctor Who: The Savages; was assigned the AA production code | --                                                | London, Greater London, England, UK; England, Wales, UK             |
+| 1992         | games  | title  | Ancient Anguish                                              |                                                   |                                                                     |
+| 1993 --      | media  | group  | AA Films                                                     | --                                                | Mumbai Suburban, Mumbai, Greater Mumbai, Konkan, Maharashtra, India |
+| 2001 -- 2024 | games  | series | Ace Attorney                                                 | Capcom; Shu Takumi; Takeshi Yamazaki; Takuro Fuse |                                                                     |
+| 2002 -- 2022 | games  | series | America's Army                                               | United States Army                                | Monterey, California; Huntsville, Alabama; USA                      |
+| 2016         | music  | album  | Aa by Baauer                                                 |                                                   |                                                                     |
+| 2018 -- 2026 | media  | title  | All American (TV)                                            |                                                   | Los Angeles, California, USA                                        |
+| 2021         | music  | song   | AA by Walker Hayes                                           |                                                   |                                                                     |
+|              | other  | group  | Alcoholics Anonymous                                         | --                                                | USA                                                                 |
