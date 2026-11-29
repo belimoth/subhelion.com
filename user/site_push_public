@@ -20,7 +20,7 @@ cd /a/void/push
 
 # aws s3 static site
 
-function site_push_aws {
+function site_push_aw {
 	set -o noglob
 
 	site=s3://www.subhelion.com
@@ -47,22 +47,26 @@ function site_push_aws {
 	aws --profile subhelion.com cloudfront create-invalidation --distribution-id $dist --paths "/*"
 }
 
-# cloudflare pages
+# cloudflare
 
-function site_push_clf {
+function site_push_cf {
 	skip
 }
 
 # digital ocean
 
-function site_push_dio {
+function site_push_do {
 	skip
 }
 
 # neocities
 
-function site_push_neo {
-	skip
+function site_push_one_nc {
+	var 1
+	var 2 $1
+	curl -H "Authorization: Bearer YOUR_API_KEY" --form "hello.html=@local.html" https://neocities.org/api/upload
 }
 
-site_push_aws
+# site_push_aw
+
+site_push_one_nc
