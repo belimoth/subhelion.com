@@ -1,0 +1,56 @@
+html {
+	--bg: light-dark( #FFF, #000 );
+	--fg: light-dark( #000, #FFF );
+
+	--ora:#E69F00;
+	--sky:#56B4E9;
+	--gre:#009E73;
+	--yel:#F0E442;
+	--blu:#0072B2;
+	--red:#D55E00;
+	--pur:#CC79A7;
+	--gry:#999999;
+	--bla:#000000;
+	--amb:#F5C710;
+
+	--per: var( --pur );
+	--pri: var( --ora );
+	--pub: var( --sky );
+
+	--coco-0: #1C1C1C;
+	--coco-1: #FFD467;
+	--coco-2: #FDF5E8;
+
+	--swsh: #E4499C;
+
+	--neoc: #6BA8B4;
+
+	--dci0: #000000;
+	--dci1: #FFFFFF;
+	--dci2: #B90080;
+	--dci3: #F7E75A;
+	--dci4: #D15371;
+	--dci5: #DB7E6B;
+}
+
+html {
+	background: var( --bg );
+	color:      var( --fg );
+}
+
+html[dark] {
+	--bg: light-dark( #000, #FFF );
+	--fg: light-dark( #FFF, #000 );
+}
+
+html {
+	caret-color: transparent;
+}
+
+input {
+	caret-color: currentColor;
+}
+
+*[per] { color: var( --per ); }
+*[pri] { color: var( --pri ); }
+*[pub] { color: var( --pub ); }

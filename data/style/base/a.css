@@ -1,0 +1,363 @@
+section > a,
+main > a,
+side > a,
+div  > a {
+	background: var( --color );
+	color: var( --fg );
+}
+
+a[pub] {
+	--color: var( --pub );
+	color: var( --fg );
+}
+
+a[pri] {
+	--color: var( --pri );
+	color: var( --fg );
+}
+
+a[per] {
+	--color: var( --per );
+	color: var( --fg );
+}
+
+a:hover,
+a:active {
+	background: var( --fg );
+	color: var( --color );
+}
+
+a:empty {
+	pointer-events: none;
+}
+
+div:not([app]) > a:hover,
+div:not([app]) > a:active,
+div[app] > a[none]:hover,
+div[app] > a[none]:active {
+	color: var( --bg );
+}
+
+a[home] {
+	color: var( --fg );
+	user-select: all;
+}
+
+a[home],
+p > a {
+	background: none;
+	display: inline;
+	cursor: pointer;
+	text-decoration: underline;
+	white-space: nowrap;
+}
+
+a[home]:hover, a[home]:active {
+	background: none;
+	color: var( --fg )
+}
+
+p > a:hover, p > a:active {
+	background: none;
+	color: var( --fg )
+}
+
+a[itch] {
+	background: #FA5C5C;
+	color: #FFF;
+	font-size: 20px;
+	font-weight: 600;
+}
+
+a[itch]:hover,
+a[itch]:active {
+	background: #FFF;
+	color: #FA5C5C;
+}
+
+a {
+	cursor: pointer;
+}
+
+a[comradery] {
+	padding: 0;
+	width: 206px;
+	max-width: 206px;
+}
+
+a[comradery]:hover  > svg,
+a[comradery]:active > svg {
+	background: var( --coco-2 );
+}
+
+a[comradery]:hover  > svg path:first-child,
+a[comradery]:active > svg path:first-child {
+	fill: var( --coco-1 );
+}
+
+a[sweetshop] {
+	background: var( --swsh );
+	color: #FFF;
+	font-weight: 600;
+}
+
+a[sweetshop]:hover,
+a[sweetshop]:active {
+	background: #FFF;
+	color: var( --swsh );
+}
+
+main a,
+side a,
+a[tri],
+a[href^=join] {
+	text-decoration: underline;
+}
+
+div[pub] > a {
+	text-decoration: underline;
+}
+
+a[dci] {
+	background: var(--dci2);
+	color: var(--dci3);
+	font-weight: 600;
+	text-decoration: none;
+}
+
+a[dci]:hover,
+a[dci]:active {
+	background: var(--dci3);
+	color: var(--dci2);
+}
+
+div[app] > a {
+	width: 180px;
+}
+
+form > a {
+	color: var( --fg );
+	background: var( --pub );
+	line-height: 60px;
+	width: 60px;
+	padding: 0 10px;
+}
+
+h2 > a[pub] {
+	background: var( --pub );
+}
+
+h2 > a[per] {
+	background: var( --per );
+}
+
+h2 > a[pub]:hover,
+h2 > a[pub]:active {
+	background: var( --fg );
+	color: var( --pub );
+}
+
+h2 > a[per]:hover,
+h2 > a[per]:active {
+	background: var( --fg );
+	color: var( --per );
+}
+
+h2 > a[pub],
+h2 > a[per] {
+	user-select: none;
+	padding: 0 10px;
+	line-height: 60px;
+}
+
+main > a {
+	text-decoration-thickness: 3px;
+	text-underline-offset: 3px;
+}
+
+a[pub][top] {
+	background: none;
+	color: var( --pub );
+}
+
+a[pub][top]:hover,
+a[pub][top]:active {
+	background: var( --fg );
+}
+
+
+a[per][top] {
+	background: none;
+	color: var( --per );
+}
+
+a[per][top]:hover,
+a[per][top]:active {
+	background: var( --fg );
+}
+
+p > a:hover,
+p > a:active {
+	color: var( --bg );
+}
+
+a[top] {
+	margin: 0 6px;
+	flex: 1 1 0;
+}
+
+h3 {
+	margin: 12px 0;
+}
+
+div + h4 {
+	margin-top: 0;
+}
+
+svg {
+	background: var( --coco-1 );
+	padding: 0 20px;
+	height: 60px;
+}
+
+a[peer] {
+	font-weight: 600;
+}
+
+a[comradery] {
+    width: 180px;
+}
+
+a[peer] {
+    width: 180px;
+    white-space: wrap;
+    line-height: 20px;
+    overflow: hidden;
+    min-width: 180px;
+}
+
+div[app] a[peer] {
+    line-height: 60px;
+}
+
+
+a[peer] {
+	line-height: 60px;
+}
+
+a[peer][x2] {
+	line-height: 20px;
+	padding-top: 10px;
+}
+
+a[peer][x3] {
+	line-height: 20px;
+}
+
+a[pub][wip] {
+	background: var(--bg);
+	color: var(--pub);
+	box-shadow: inset 0 0 0 3px var(--pub);
+	padding: 0;
+}
+
+a[pri][wip] {
+	background: var(--bg);
+	color: var(--pri);
+	box-shadow: inset 0 0 0 3px var(--pri);
+	padding: 0;
+}
+
+a[per][wip] {
+	background: var(--bg);
+	color: var(--per);
+	box-shadow: inset 0 0 0 3px var(--per);
+	padding: 0;
+}
+
+a[pub] {
+	padding: 0;
+}
+
+a[pri] {
+	padding: 0;
+}
+
+a[per] {
+	padding: 0;
+}
+
+div[dci] > a[dci]:hover,
+div[dci] > a[dci]:active {
+	color: var(--dci2);
+}
+
+a[neocities] {
+	background: var(--neoc);
+	color: #fff;
+}
+
+a[neocities]:hover,
+a[neocities]:active {
+	background: #fff;
+	color: var(--neoc);
+}
+
+div[dci] {
+	outline: 10px solid var(--dci2);
+	background: var(--dci3);
+	color: var(--dci2);
+}
+
+div[clay] {
+	--bg: #DDD;
+}
+
+div[clay] > a {
+	background: var(--fg);
+	color: var(--bg);
+}
+
+div[clay] > a:hover,
+div[clay] > a:active {
+	background: var(--bg);
+	color: var(--fg);
+}
+
+div[clay] {
+	outline: 10px solid var(--fg);
+	background: var(--bg);
+	color: var(--fg);
+}
+
+div[eta] {
+	outline: 10px solid var(--fg);
+	--bg: #DDD;
+	background: var(--bg);
+	--fg: #AAA;
+}
+
+date {
+	color: var(--fg);
+}
+
+div[eta] > a:hover {
+	outline: none;
+}
+
+a[ghost] {
+	background: var(--bg);
+	--bg: #15171A;
+	color: #D1FF19;
+}
+
+a[ghost]:hover,
+a[ghost]:active {
+	--bg: #D1FF19;
+	color: #15171A;
+}
+
+main > a[href] {
+	text-decoration-thickness: 3px;
+	text-underline-offset: 3px;
+}

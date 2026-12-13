@@ -1,0 +1,216 @@
+h1, h2, h3, h4 {
+	text-align: center;
+}
+
+div {
+	display: flex;
+	justify-content: center;
+	gap: 10px;
+}
+
+div > h3 {
+	flex: 1 1 0;
+}
+
+div > p {
+	flex: 1 1 0;
+	text-align: center;
+}
+
+section {
+	text-align: center;
+}
+
+main, side {
+	display: flex;
+	justify-content: center;
+
+	padding: 0 10px;
+	flex-wrap: wrap;
+}
+
+main {
+	font-size: 60px;
+	gap: 10px;
+}
+
+side {
+	width: auto;
+	gap: 6px;
+	font-size: 18px;
+}
+
+section > a,
+main > a,
+side > a,
+div  > a {
+	height: 60px;
+	line-height: 60px;
+
+	text-decoration: none;
+	text-align: center;
+}
+
+main > a {
+	flex: 1 1 0;
+	max-width: 240px;
+	height: 240px;
+	line-height: 240px;
+}
+
+side > a {
+	flex: 1 1 0;
+	max-width: 60px;
+	height: 60px;
+	line-height: 60px;
+}
+
+section > a,
+div > a {
+	flex: 0 1 auto;
+	text-align: center;
+	padding: 0 10px;
+}
+
+div > a[tri] {
+	flex: 1 1 0;
+	max-width: 100px;
+}
+
+div > h3,
+div > p {
+	max-width: 480px;
+}
+
+date {
+	font-size: 10px;
+}
+
+h2 {
+	line-height: 60px;
+	margin: 6px 0;
+}
+
+body {
+	margin: 20px;
+}
+
+output + h2 {
+	flex-wrap: wrap;
+}
+
+output + h2 {
+	display: flex;
+}
+
+output + h2 > span {
+	white-space: wrap;
+	line-height: 30px;
+}
+
+div[app] {
+	flex-wrap: wrap;
+}
+
+main > div > a {
+	width: 240px;
+	height: 240px;
+	line-height: 240px;
+}
+
+main > div {
+	width: 240px;
+	display: flex;
+	flex-direction: column;
+}
+
+div {
+	flex-wrap: wrap;
+}
+
+div[app] + div {
+	margin-top: 10px;
+}
+
+div {
+	max-width: 960px;
+	margin: auto;
+}
+
+main > div {
+	margin: 0;
+}
+
+div > section {
+	width: 180px;
+}
+
+div[dci] {
+	width: 100%;
+	flex-direction: column
+}
+
+div > p {
+	max-width: none;
+}
+
+a[dci] {
+	width: 100%;
+}
+
+div[dci] {
+	padding: 5px;
+}
+
+div[clay] {
+	width: 100%;
+	flex-direction: column;
+}
+
+div[clay] > a {
+	width: 100%;
+}
+
+div[clay] {
+	padding: 5px;
+}
+
+h4 + div[clay] {
+	margin-top: 40px;
+}
+
+div > p {
+	max-width: none;
+}
+
+div[eta] {
+	width: 100%;
+	flex-direction: column;
+	padding: 5px;
+}
+
+div {
+	margin-bottom: 10px;
+}
+
+img[map] {
+	width: 960px;
+	height: 480px;
+}
+
+html {
+	overflow: hidden;
+	height: 100vh;
+}
+
+body {
+	overflow: hidden;
+	position: relative;
+	height: 100vh;
+	margin: 0;
+}
+
+main,
+main > div {
+	gap: 6px;
+}

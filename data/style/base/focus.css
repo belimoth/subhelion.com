@@ -1,0 +1,5 @@
+a:hover:not(:active),
+a:focus:not(:active),
+input:focus {
+	outline: 3px solid var( --fg );
+}

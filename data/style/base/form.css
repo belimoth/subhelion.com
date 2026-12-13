@@ -1,0 +1,47 @@
+output {
+	display: block;
+	background: var( --red );
+	color: #FFF;
+	text-align: center;
+	line-height: 60px;
+}
+
+form {
+	justify-content: center;
+	text-align: center;
+	display: flex;
+	gap: 6px;
+}
+
+form > input {
+	height: 60px;
+	line-height: 60px;
+	padding: 0 10px;
+	font-size: 18px;
+}
+
+input {
+	background: none;
+	border: 4px solid var( --pub );
+	color: var( --pub );
+}
+
+form[sign] {
+	display: flex;
+	flex-direction: column;
+}
+
+form[sign] input {
+	max-width: 240px;
+	font-size: 56px;
+	line-height: 80px;
+	height: 80px;
+	font-family: monospace;
+}
+
+input[password] {
+	color: #FFF;
+	border-color: currentColor;
+	text-security: disc; -moz-text-security: disc; -webkit-text-security: disc;
+	caret-color: transparent;
+}

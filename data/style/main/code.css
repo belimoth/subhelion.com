@@ -1,0 +1,112 @@
+* {
+	user-select: none !important;
+}
+
+html {
+	background: var( --pub );
+	color: #FFF;
+}
+
+input {
+	border: 4px solid currentColor;
+    color: inherit;
+}
+
+form > a {
+    color: var(--pub);
+    background: #FFF;
+}
+
+a:hover:not(:active), a:focus:not(:active), input:focus {
+    /* outline: 3px solid currentColor; */
+}
+
+input::placeholder {
+	color: #FFF;
+	opacity: 0.4;
+}
+
+a[home] {
+	color: #FFF;
+}
+
+main {
+	flex-direction: column;
+	justify-content: left;
+}
+
+main > div {
+	flex-direction: row;
+	justify-content: left;
+	width: 100%;
+	max-width: 100%;
+}
+
+h2 {
+	font-size: 24px;
+	margin: 0;
+}
+
+main > div > h2 {
+	line-height: 240px;
+	width: 240px;
+}
+
+main > div > a {
+	background: #FFF;
+	color: var(--pub);
+	text-decoration-thickness: 2px;
+	font-size: 24px;
+	font-size: 18px;
+	line-height: 60px;
+	padding-top: 180px;
+}
+
+top > h2 > a {
+	color: #FFF !important;
+}
+
+top {
+	display: flex;
+	gap: 3px;
+	color: #FFF;
+}
+
+top a {
+	flex: 1 1 0;
+	text-align: center;
+	background: var(--bg);
+	line-height: 60px;
+}
+
+a[pub] {
+	--bg: var(--pub);
+	color: #FFF;
+}
+
+a[pri] {
+	--bg: var(--pri);
+	--fg: #FFF;
+}
+
+a[per] {
+	--bg: var(--per);
+	--fg: #FFF;
+}
+
+main > div > a[wip] {
+	background: #FFF;
+	color: var(--pri);
+}
+
+main > div > a[vend] {
+	background: #FFF;
+	color: var(--per);
+}
+
+a:hover,
+a:active {
+	--fg: #FFF;
+	background: var(--fg);
+	color: #000 !important;
+}

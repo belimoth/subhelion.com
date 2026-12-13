@@ -1,0 +1,251 @@
+a[game] {
+	display: flex;
+	font-size: 18px;
+	text-decoration-thickness: 1px;
+	flex-direction: column;
+	line-height: 40px;
+	text-decoration: none;
+	border: 10px solid #FFF;
+	overflow: hidden;
+}
+
+a[game] img {
+	display: block;
+	width: 300px;
+	height: 220px;
+	min-width: 300px;
+	min-height: 220px;
+	margin-bottom: -50px;
+}
+
+a[game][like] {
+	position: relative;
+}
+
+a[game][like]::before {
+	content: "🎔";
+	display: block;
+	position: absolute;
+	bottom: 12.6px;
+	left: 18px;
+	color: #FFF;
+	font-size: 22px;
+}
+
+a[game][like]::after {
+	content: "🎔";
+	display: block;
+	position: absolute;
+	bottom: 12px;
+	left: 20px;
+	color: var(--per);
+}
+
+main[style] > a[game][like]::before,
+main[genre] > a[game][like]::before {
+	content: "🎔";
+	bottom: 0;
+	bottom: 16.6px;
+}
+
+main[style] > a[game][like]::after,
+main[genre] > a[game][like]::after {
+	content: "🎔";
+	bottom: 16px;
+}
+
+page#play main[style] > h1 {
+	display: flex;
+	flex-direction: row;
+	line-height: 90px;
+	height: 90px;
+}
+
+page#play main[style] > h1 > a[like] {
+	position: relative;
+	height: 90px;
+	width: 60px;
+	flex-shrink: 0;
+}
+
+page#play main[style] > h1 > b {
+	flex-grow: 1;
+	line-height: 90px;
+	height: 90px;
+}
+
+a[like]::before {
+	content: "🎔";
+	display: block;
+	position: absolute;
+	bottom: 12.6px;
+	left: 18px;
+	color: #FFF;
+	font-size: 22px;
+}
+
+a[like]::after {
+	content: "🎔";
+	display: block;
+	position: absolute;
+	bottom: 12px;
+	left: 20px;
+	color: var(--per);
+}
+
+old {
+	content: "❤︎";
+}
+
+h1[game] {
+	width: 320px;
+	line-height: 240px;
+	font-size: 32px;
+	margin: 0;
+	user-select: none;
+}
+
+page:not(#home) main {
+	margin: 6px 0;
+	justify-content: center;
+}
+
+page:not(#home) input {
+	border-color: #FFF;
+	color: #FFF;
+}
+
+input::placeholder {
+	color: #000;
+	opacity: 0.4;
+}
+
+page:not(#home) input::placeholder {
+	color: #FFF;
+	opacity: 0.4;
+}
+
+a > h1 {
+	margin: 0;
+	line-height: 90px;
+	user-select: none;
+}
+
+a[h1] {
+	width: calc( 100% - 20px );
+	background: var(--fg);
+	color: var(--bg);
+	gap: 0;
+	line-height: 90px;
+	height: 90px;
+}
+
+div[h1] {
+	width: 100%;
+	max-width: 100%;
+	max-width: 2296px;
+	margin: 6px auto;
+	flex-grow: 1;
+	gap: 0;
+}
+
+page:not(#home) div[h1] > a[h1]:hover,
+page:not(#home) div[h1] > a[h1]:active {
+	--fg: #000;
+	background: #000;
+	color: #FFF;
+}
+
+main > a[game] {
+	flex: 0 0 320px;
+	width: 320px;
+	max-width: 320px;
+}
+
+main[style] > h1 > a {
+	height: 240px;
+	line-height: 240px;
+	display: block;
+	text-decoration: none;
+	color: var(--bg);
+	background: var(--fg);
+}
+
+main[style] > a[game],
+main[genre] > a[game] {
+	height: 90px;
+}
+
+main[style] > a[game] > img,
+main[genre] > a[game] > img {
+	height: 70px;
+	min-height: 70px;
+	margin-bottom: -55px;
+}
+
+main[style] > a[game] > b,
+main[genre] > a[game] > b {
+	top: 0;
+}
+
+main[style] > h1[game] {
+	height: 90px;
+	line-height: 90px;
+}
+
+page#play > main {
+	max-width: 2296px;
+	margin: 6px auto;
+}
+
+page#play > top {
+	max-width: 2296px;
+	margin: 6px auto;
+	padding: 0 10px;
+}
+
+main[style] > h1[game] > a[like] {
+	line-height: 80px;
+	text-align: center;
+	width: 90px;
+	flex-shrink: 0;
+	min-width: 90px;
+	padding-left: 20px;
+}
+
+main[style] > h1[game] > a[like]::before {
+	position: absolute;
+	top: 0;
+	left: 30px;
+}
+
+main[style] > h1[game] > a[like]::after {
+	position: absolute;
+	top: 0;
+	left: 30px;
+	color: var(--pub);
+}
+
+main[style] > h1[game] > a[like]::after {
+	position: absolute;
+	top: 0;
+	left: 30px;
+	color: var(--pub);
+}
+
+main[game] > h1[game] > a {
+	--fg: var(--pub);
+	--bg: #FFF;
+	background: var(--bg);
+	color: var(--fg);
+	width: 100%;
+	display: block;
+	text-decoration: none;
+}
+
+page#play main[game] > h1[game] > a:hover,
+page#play main[game] > h1[game] > a:active {
+	background: #000;
+	color: var(--pub);
+	outline-color: #000;
+}

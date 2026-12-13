@@ -1,0 +1,24 @@
+img[user] {
+	width: 60px;
+	height: 60px;
+	box-shadow: 0 0 0 3px var( --bg );
+	border-radius: 30px;
+	padding: 3px;
+	margin: 3px 3px;
+}
+
+img[user]:not([src]) {
+	opacity: 0;
+}
+
+img[user][pub] {
+	box-shadow: 0 0 0 3px var( --pub );
+}
+
+img[user][per] {
+	box-shadow: 0 0 0 3px var( --per );
+}
+
+img[user][pri] {
+	box-shadow: 0 0 0 3px var( --pri );
+}
