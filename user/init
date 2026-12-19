@@ -5,36 +5,8 @@ set -o allexport
 
 use a
 
-[[ -h /a/code/cafe.subhelion.com/data/image ]] || ln --symbolic /a/void/data/image /a/code/cafe.subhelion.com/data/image
-[[ -h /a/code/chat.subhelion.com/data/image ]] || ln --symbolic /a/void/data/image /a/code/chat.subhelion.com/data/image
-[[ -h /a/code/code.subhelion.com/data/image ]] || ln --symbolic /a/void/data/image /a/code/code.subhelion.com/data/image
-[[ -h /a/code/data.subhelion.com/data/image ]] || ln --symbolic /a/void/data/image /a/code/data.subhelion.com/data/image
-[[ -h /a/code/fund.subhelion.com/data/image ]] || ln --symbolic /a/void/data/image /a/code/fund.subhelion.com/data/image
-[[ -h /a/code/help.subhelion.com/data/image ]] || ln --symbolic /a/void/data/image /a/code/help.subhelion.com/data/image
-[[ -h /a/code/home.subhelion.com/data/image ]] || ln --symbolic /a/void/data/image /a/code/home.subhelion.com/data/image
-[[ -h /a/code/play.subhelion.com/data/image ]] || ln --symbolic /a/void/data/image /a/code/play.subhelion.com/data/image
-[[ -h /a/code/read.subhelion.com/data/image ]] || ln --symbolic /a/void/data/image /a/code/read.subhelion.com/data/image
-[[ -h /a/code/shop.subhelion.com/data/image ]] || ln --symbolic /a/void/data/image /a/code/shop.subhelion.com/data/image
-[[ -h /a/code/site.subhelion.com/data/image ]] || ln --symbolic /a/void/data/image /a/code/site.subhelion.com/data/image
-[[ -h /a/code/user.subhelion.com/data/image ]] || ln --symbolic /a/void/data/image /a/code/user.subhelion.com/data/image
-[[ -h /a/code/vote.subhelion.com/data/image ]] || ln --symbolic /a/void/data/image /a/code/vote.subhelion.com/data/image
-[[ -h /a/code/wave.subhelion.com/data/image ]] || ln --symbolic /a/void/data/image /a/code/wave.subhelion.com/data/image
-
-[[ -h /a/code/cafe.subhelion.com/data/style ]] || ln --symbolic /a/data/style /a/code/cafe.subhelion.com/data/style
-[[ -h /a/code/chat.subhelion.com/data/style ]] || ln --symbolic /a/data/style /a/code/chat.subhelion.com/data/style
-[[ -h /a/code/code.subhelion.com/data/style ]] || ln --symbolic /a/data/style /a/code/code.subhelion.com/data/style
-[[ -h /a/code/data.subhelion.com/data/style ]] || ln --symbolic /a/data/style /a/code/data.subhelion.com/data/style
-[[ -h /a/code/fund.subhelion.com/data/style ]] || ln --symbolic /a/data/style /a/code/fund.subhelion.com/data/style
-[[ -h /a/code/help.subhelion.com/data/style ]] || ln --symbolic /a/data/style /a/code/help.subhelion.com/data/style
-[[ -h /a/code/home.subhelion.com/data/style ]] || ln --symbolic /a/data/style /a/code/home.subhelion.com/data/style
-[[ -h /a/code/play.subhelion.com/data/style ]] || ln --symbolic /a/data/style /a/code/play.subhelion.com/data/style
-[[ -h /a/code/read.subhelion.com/data/style ]] || ln --symbolic /a/data/style /a/code/read.subhelion.com/data/style
-[[ -h /a/code/shop.subhelion.com/data/style ]] || ln --symbolic /a/data/style /a/code/shop.subhelion.com/data/style
-[[ -h /a/code/site.subhelion.com/data/style ]] || ln --symbolic /a/data/style /a/code/site.subhelion.com/data/style
-[[ -h /a/code/user.subhelion.com/data/style ]] || ln --symbolic /a/data/style /a/code/user.subhelion.com/data/style
-[[ -h /a/code/vote.subhelion.com/data/style ]] || ln --symbolic /a/data/style /a/code/vote.subhelion.com/data/style
-[[ -h /a/code/wave.subhelion.com/data/style ]] || ln --symbolic /a/data/style /a/code/wave.subhelion.com/data/style
-
+[[ -h /a/code/data/image ]] || ln --symbolic /a/void/data/image /a/code/data/image
+[[ -h /a/code/data/style ]] || ln --symbolic /a/data/style      /a/code/data/style
 
 cd   /a
 path /a/user
